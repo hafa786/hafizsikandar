@@ -12,6 +12,7 @@ export default function Hero() {
         <div className="hero-actions">
           <a className="button button-primary" href="#ai">View selected work</a>
           <a className="button button-secondary" href="#contact">Get in touch</a>
+          <a className="button cv-link" href="/hafiz-sikandar-cv.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
         </div>
         <p className="hero-location">Based in Vantaa, Finland</p>
       </div>

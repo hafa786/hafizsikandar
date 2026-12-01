@@ -12,8 +12,8 @@ export const JOBS: Job[] = [
   {
     title: 'Senior Software Consultant',
     company: 'Hassean Health Ltd.',
-    period: 'Sep 2025 – Present',
-    location: 'London, UK (Remote)',
+    period: 'Sep 2025 – Sep 2026',
+    location: 'Helsinki, Finland (Remote)',
     highlight: true,
     bullets: [
       'Own the end-to-end technical development of an AI-powered health assistant, including architecture, engineering decisions, implementation, deployment, and production delivery.',
@@ -31,7 +31,7 @@ export const JOBS: Job[] = [
     title: 'Senior Software Engineer',
     company: 'FIMM – Helsinki University',
     period: 'Mar 2025 – Aug 2025',
-    location: 'Helsinki, Finland',
+    location: 'Helsinki, Finland (on-site)',
     bullets: [
       'Developed and enhanced biomedical software for a national genomics programme, building analysis tools to support complex genomic data workflows.',
       'Designed and implemented cloud-native Kubernetes environments on Google Cloud, containerizing services with Docker to ensure consistent execution across local and production environments.',
@@ -47,7 +47,7 @@ export const JOBS: Job[] = [
     title: 'Full Stack Developer',
     company: 'Blueprint Genetics Oy',
     period: 'May 2022 – Feb 2025',
-    location: 'Espoo, Finland',
+    location: 'Espoo, Finland (hybrid)',
     bullets: [
       'Designed and delivered a centralized Customer Identity and Access Management (CIAM) solution on AWS, replacing application-specific authentication with a scalable shared authentication and authorization service.',
       'Developed and shipped full-stack product features using Go, Java/Spring Boot, Python, PHP, React, TypeScript, and modern API-driven architectures.',
@@ -64,7 +64,7 @@ export const JOBS: Job[] = [
     title: 'Software Engineer',
     company: 'Dream Broker Oy',
     period: 'Aug 2019 – Apr 2022',
-    location: 'Helsinki, Finland',
+    location: 'Helsinki, Finland (on-site)',
     bullets: [
       'Developed and maintained a production video communication platform, delivering new features and improving existing functionality across the software stack.',
       'Built full-stack features across backend and frontend systems using Java/Spring Boot, Python, PHP, React, Angular, Vue.js, and modern web technologies.',
@@ -80,7 +80,7 @@ export const JOBS: Job[] = [
     title: 'Full Stack Developer',
     company: 'HeyDay Oy',
     period: 'Apr 2018 – Mar 2019',
-    location: 'Helsinki, Finland',
+    location: 'Helsinki, Finland (on-site)',
     bullets: [
       'Designed and developed REST APIs and microservices, building scalable backend functionality across multiple application services.',
       'Built full-stack application features using Python/Flask, Node.js, Java/Spring Boot, PHP, Angular, Vue.js, and MySQL.',
@@ -97,7 +97,7 @@ export const JOBS: Job[] = [
     title: 'Back-End Developer',
     company: 'EHeaven Oy',
     period: 'Feb 2017 – May 2018',
-    location: 'Helsinki, Finland',
+    location: 'Helsinki, Finland (on-site)',
     bullets: [
       'Backend development with PHP/Symfony, MongoDB, MySQL',
       'Unit testing with PhpUnit, DevOps technologies',

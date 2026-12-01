@@ -113,9 +113,16 @@ a {
 
 .site-mark,
 .site-nav a:hover,
+.site-nav a[aria-current],
 .contact-links a:hover,
 .experience-details summary:hover {
   color: var(--accent);
+}
+
+.site-nav a[aria-current] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.4em;
 }
 
 .hero {
@@ -187,6 +194,15 @@ a {
 .button-secondary:hover {
   background: rgba(0, 255, 224, 0.08);
   border-color: var(--accent);
+}
+
+.cv-link {
+  gap: 0.4rem;
+  color: var(--muted);
+}
+
+.cv-link:hover {
+  color: var(--accent);
 }
 
 .hero-location {
@@ -298,22 +314,11 @@ a {
   font-weight: 800;
 }
 
-.project-content > p:not(.eyebrow),
-.project-details dd,
 .experience-bullets,
 .education-list dd,
 .language-list dd,
 .contact-section p {
   color: var(--muted);
-}
-
-.project-details {
-  display: grid;
-  gap: 0.65rem;
-}
-
-.project-details dt {
-  font-weight: 700;
 }
 
 .tags {
@@ -327,6 +332,98 @@ a {
 .project-content .tags {
   margin-top: auto;
   padding-top: 0.4rem;
+}
+
+.project-outcome {
+  font-weight: 600;
+}
+
+.text-link {
+  color: var(--accent);
+  font: 0.85rem/1.5 var(--mono);
+  text-underline-offset: 0.25em;
+}
+
+.text-link:hover {
+  color: #81ffef;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.75rem;
+}
+
+.case-study {
+  max-width: 46rem;
+}
+
+.case-header {
+  display: grid;
+  justify-items: start;
+  gap: 0.75rem;
+}
+
+.case-header .eyebrow {
+  margin-top: 1.25rem;
+}
+
+.case-header .section-title {
+  margin-bottom: 0;
+  color: var(--accent);
+}
+
+.case-outcome {
+  font-size: clamp(1.1rem, 3vw, 1.35rem);
+  font-weight: 600;
+}
+
+.case-workflow {
+  margin: 2rem 0 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: var(--surface);
+}
+
+.case-workflow-caption {
+  margin-bottom: 0.75rem;
+  color: var(--muted);
+  font: 0.8rem/1.5 var(--mono);
+}
+
+.case-flow-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: 0.75rem;
+  padding-left: 1rem;
+}
+
+.case-flow-steps li {
+  padding: 0.4rem;
+}
+
+.case-flow-steps li::marker {
+  color: var(--accent);
+  font-family: var(--mono);
+}
+
+.case-section {
+  margin-block: 1.75rem;
+}
+
+.case-section h2 {
+  margin-bottom: 0.55rem;
+  font-size: 1.35rem;
+}
+
+.case-section p {
+  color: var(--muted);
+}
+
+.case-section p + p {
+  margin-top: 0.65rem;
 }
 
 .tags li {
